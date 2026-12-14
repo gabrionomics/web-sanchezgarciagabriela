@@ -115,6 +115,17 @@ h3 { font-size: 1.05rem; }
 .entrada ul { margin: 0.75rem 0 0 1.1rem; font-size: 0.93rem; }
 .entrada li { margin-bottom: 0.3rem; }
 
+/* Cursos y seminarios, dentro de Education */
+.grupo { margin: 2.5rem 0 1rem; font-size: 1.35rem; scroll-margin-top: 4.5rem; }
+.cursos { background: #fff; border: 1px solid var(--borde); border-radius: 8px; }
+.curso-anio { display: grid; grid-template-columns: 150px 1fr; gap: 1.5rem; padding: 1.25rem 1.5rem; border-bottom: 1px solid var(--borde); }
+.curso-anio:last-child { border-bottom: 0; }
+.anio { font-family: var(--letra-titulos); font-size: 1.2rem; font-weight: 600; color: var(--acento); }
+.curso-anio ul { list-style: none; font-size: 0.95rem; }
+.curso-anio li { margin-bottom: 0.9rem; }
+.curso-anio li:last-child { margin-bottom: 0; }
+.curso-anio span, .curso-anio small { display: block; color: var(--gris); font-size: 0.85rem; }
+
 /* Premios y becas */
 .bloque { margin-top: 3.5rem; scroll-margin-top: 4rem; }
 .premios { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
@@ -169,5 +180,6 @@ footer {
   .portada { grid-template-columns: 1fr; gap: 1.5rem; }
   .monograma { width: 120px; height: 120px; font-size: 2.2rem; }
   .premios { grid-template-columns: 1fr; }
+  .curso-anio { grid-template-columns: 1fr; gap: 0.5rem; padding: 1.2rem; }
   .entrada { grid-template-columns: 1fr; gap: 0.4rem; padding: 1.2rem; }
 }
