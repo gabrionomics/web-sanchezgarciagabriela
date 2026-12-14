@@ -128,14 +128,13 @@ h3 { font-size: 1.05rem; }
 
 /* Premios y becas */
 .bloque { margin-top: 3.5rem; scroll-margin-top: 4rem; }
-.premios { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+.premios { display: grid; grid-template-columns: repeat(2, 1fr); grid-auto-rows: 1fr; gap: 1.25rem; }
 .premio { background: #fff; border: 1px solid var(--borde); border-top: 4px solid var(--acento); border-radius: 10px; padding: 1.25rem; }
 .premio-arriba { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.9rem; }
 .premio-icono { width: 40px; height: 40px; padding: 8px; border-radius: 50%; background: var(--fondo-alterno); fill: none; stroke: var(--acento); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .premio-anio { font-family: var(--letra-titulos); font-size: 1.5rem; font-weight: 600; color: var(--acento); }
 .premio-tipo { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gris); margin-bottom: 0.3rem; }
 .premio-lugar { color: var(--acento); font-weight: 600; font-size: 0.92rem; margin-top: 0.3rem; }
-.premio-detalle { margin-top: 0.5rem; font-size: 0.95rem; }
 
 .lista-tarjeta {
   list-style: none;
