@@ -130,7 +130,7 @@ h3 { font-size: 1.05rem; }
 
 /* Habilidades y contacto */
 .rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.25rem; }
-#contacto .rejilla { margin-top: 1.5rem; }
+#contact .rejilla { margin-top: 1.5rem; }
 
 .tarjeta {
   background: #fff;
